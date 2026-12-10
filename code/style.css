@@ -1,0 +1,143 @@
+:root{
+    /* PRIMARY COLORS */
+    --blue-100: hsl(225, 100%, 94%);
+    --blue-700: hsl(245, 75%, 52%);
+
+    /* NEUTRAL COLORS */
+    --blue-50: hsl(225, 100%, 98%);
+    --gray-600: hsl(224, 23%, 55%);
+    --blue-950: hsl(223, 47%, 23%);
+
+    /* BODY COPY */
+    --font-size-paragraph: 16px;
+
+    /* FONT FAMILIES */
+    --font-family: 'Red Hat Display', sans-serif;
+    --weight-500: 500;
+    --weight-700: 700;
+    --weight-900: 900;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    min-height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    font-family: var(--font-family);
+    font-size: var(--font-size-paragraph);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='375' height='194'%3E%3Cpath fill='%23D6E1FF' fill-rule='evenodd' d='M-131.808 155.366c97.026 51.512 204.233 51.512 321.62 0 117.388-51.512 223.27-51.512 317.648 0V0h-639.268v155.366z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.main-component{
+    border-radius: 20px 20px 20px 20px;
+    /* background-color: red; */
+}
+
+.hero-img{
+    width: 420px;
+    border-radius: 20px 20px 0 0;
+}
+
+.main-header{
+    font-weight: 900;
+    padding-top: 15px;
+}
+
+.main-header{
+    padding-bottom: 10px;
+}
+
+.main-text{
+    display: grid;
+    justify-items: center;
+    width: 420px;
+    padding-bottom: 30px;
+    padding-inline: 50px;
+    background-color: var(--blue-50);
+    border-radius: 0 0 20px 20px;
+    margin-top: -4px;
+}
+
+.inner-text{
+    padding-bottom: 15px;
+    text-align: center;
+    line-height: 30px;
+    font-size: 16px;
+}
+
+.inner-text, .price p, .btn-cancel{
+    color: var(--gray-600);
+}
+
+.price{
+    display: flex;
+    padding: 20px 25px 20px 25px ;
+    gap: 17px;
+    margin-bottom: 25px;
+    line-height: 23px;
+    background-color: var(--blue-100);
+    width: 326px;
+}
+
+.plan{
+    font-size: 16px;
+}
+
+.change{
+    display: grid;
+    align-items: center;
+    padding-left: 50px;
+}
+
+.buttons{
+    display: grid;
+    row-gap: 15px;
+}
+
+.btn{
+    /* border: 1px solid black; */
+    font-weight: bolder;
+}
+
+.btn-proceed{
+    padding: 15px ;
+    /* padding-left: 96px; */
+    padding-right: 72px;
+    padding-left: 83px;
+    color: var(--blue-50);
+    box-shadow: 0px 15px 54px -12px black;
+    text-decoration: none;
+    margin-bottom: 10px;
+    background-color: var(--blue-700);
+}
+
+.btn-proceed:hover{
+    background-color: var(--blue-950);
+    transition: .5s;
+
+}
+
+.btn-cancel{
+    padding-left: 105px;
+    text-decoration: none;
+}
+
+.price, .btn{
+    border-radius: 15px;
+}
+
+
+@media(max-width: 375px){
+    .main-text, .hero-img{
+        width: 375px;
+    }
+}
